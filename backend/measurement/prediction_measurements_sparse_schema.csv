@@ -1,0 +1,8 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T15:47:53.664Z","SP-01","Sparse low-risk baseline: automobile, one vehicle, no severe damage","127","87","783","200","0","1","0","0",""
+"2026-06-05T15:47:54.209Z","SP-02","Sparse rainy wet-road automobile crash with light damage","187","87","543","200","0","1","0","1",""
+"2026-06-05T15:47:54.851Z","SP-03","Sparse night motorcycle crash with heavy damage","155","87","641","200","1","1","1","0",""
+"2026-06-05T15:47:55.465Z","SP-04","Sparse truck crash with heavy and immobile damage","168","87","613","200","1","1","1","1",""
+"2026-06-05T15:47:56.293Z","SP-05","Sparse pedestrian crash scenario","168","87","827","200","0","1","0","0",""
+"2026-06-05T15:47:57.293Z","SP-06","Sparse head-on rainy crash with heavy damage","228","87","999","200","2","1","1","1",""
+"2026-06-05T15:47:57.877Z","SP-07","Sparse extreme motorcycle crash with night, rain, wet road, heavy and immobile damage","353","87","583","200","1","1","0","1",""

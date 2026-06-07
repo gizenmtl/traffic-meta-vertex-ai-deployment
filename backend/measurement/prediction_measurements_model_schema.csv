@@ -1,0 +1,8 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T15:40:41.728Z","MC-01","Low-risk baseline: low speed, one vehicle, no severe damage","172","87","890","200","1","1","0","1",""
+"2026-06-05T15:40:42.326Z","MC-02","Moderate-risk: medium speed, two vehicles, no severe damage","172","87","594","200","1","1","0","1",""
+"2026-06-05T15:40:43.085Z","MC-03","Motorcycle-speed risk: motorcycle involved, high speed","172","87","758","200","1","1","0","1",""
+"2026-06-05T15:40:43.703Z","MC-04","Severe damage: high speed, two vehicles, heavy damage","172","87","618","200","1","1","1","1",""
+"2026-06-05T15:40:44.316Z","MC-05","Immobile vehicle damage: high speed, vehicle cannot move","172","87","612","200","1","1","0","1",""
+"2026-06-05T15:40:44.952Z","MC-06","High-energy multi-vehicle motorcycle crash","173","87","636","200","1","1","1","1",""
+"2026-06-05T15:40:45.589Z","MC-07","Extreme-risk stress test: very high speed, four vehicles, motorcycle, severe damage","173","87","637","200","1","1","1","1",""

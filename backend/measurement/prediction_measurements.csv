@@ -1,0 +1,8 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T15:19:18.278Z","TC-01","Low-risk daytime urban automobile crash scenario","135","87","1480","200","1","1","0","1",""
+"2026-06-05T15:19:18.889Z","TC-02","Rainy evening high-speed automobile crash scenario","135","87","609","200","1","1","0","1",""
+"2026-06-05T15:19:19.514Z","TC-03","Night-time motorcycle crash scenario","137","87","624","200","1","1","0","1",""
+"2026-06-05T15:19:20.120Z","TC-04","Foggy road truck crash scenario","128","87","605","200","1","1","0","1",""
+"2026-06-05T15:19:20.820Z","TC-05","Snowy low-speed bus crash scenario","130","87","699","200","1","1","0","1",""
+"2026-06-05T15:19:21.403Z","TC-06","Unpaved road minibus crash scenario","138","87","583","200","1","1","0","1",""
+"2026-06-05T15:19:22.007Z","TC-07","Late-night high-speed truck crash scenario","129","87","604","200","1","1","0","1",""

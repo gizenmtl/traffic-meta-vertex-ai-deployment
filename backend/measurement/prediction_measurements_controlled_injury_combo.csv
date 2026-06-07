@@ -1,0 +1,9 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T16:03:05.801Z","CINJ-01","Baseline: automobile, light damage, one vehicle","132","87","735","200","0","1","0","0",""
+"2026-06-05T16:03:06.634Z","CINJ-02","Automobile with passenger victim and rear-seat passenger","188","87","832","200","1","1","0","0",""
+"2026-06-05T16:03:07.172Z","CINJ-03","Pedestrian crash with pedestrian victim","252","87","538","200","0","1","0","0",""
+"2026-06-05T16:03:07.801Z","CINJ-04","Motorcycle rollover with night and wet road","266","87","628","200","1","1","1","0",""
+"2026-06-05T16:03:08.400Z","CINJ-05","Multi-vehicle automobile crash with head-on collision and heavy damage","248","87","599","200","1","1","0","0",""
+"2026-06-05T16:03:09.042Z","CINJ-06","Bus passenger scenario with side crash","252","87","641","200","1","1","0","0",""
+"2026-06-05T16:03:09.754Z","CINJ-07","Truck crash with run-off-road, heavy damage and night conditions","282","87","712","200","1","1","0","1",""
+"2026-06-05T16:03:10.342Z","CINJ-08","High-risk pedestrian plus passenger scenario without contradictory vehicle types","272","87","588","200","1","1","0","0",""

@@ -1,0 +1,8 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T15:43:54.314Z","FS-01","Baseline low-risk case: single automobile, undamaged/light condition","756","110","439","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:54.654Z","FS-02","Rainy wet-road automobile crash with light damage","756","110","339","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:55.063Z","FS-03","Night motorcycle crash with heavy damage and rollover","756","110","408","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:55.392Z","FS-04","Multi-vehicle truck crash with immobile and heavy damage","756","110","329","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:55.703Z","FS-05","Pedestrian crash scenario","756","110","311","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:56.056Z","FS-06","Head-on rainy wet-road crash with heavy damage","756","110","353","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:43:56.385Z","FS-07","Extreme stress test: multi-vehicle motorcycle crash, night, wet road, heavy and immobile damage","756","110","328","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."

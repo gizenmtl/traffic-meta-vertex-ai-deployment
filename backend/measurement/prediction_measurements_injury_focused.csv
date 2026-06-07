@@ -1,0 +1,8 @@
+timestamp,caseId,description,payloadBytes,responseBytes,latencyMs,httpStatus,total_dead,total_injured,driver_dead,driver_injured,error
+"2026-06-05T15:55:12.018Z","INJ-01","Low-injury baseline: single automobile, light damage","141","110","528","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:12.485Z","INJ-02","Passenger involved: automobile crash with passenger victim","162","110","465","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:12.811Z","INJ-03","Pedestrian involved: pedestrian crash with pedestrian victim","226","110","326","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:13.129Z","INJ-04","Bus/minibus passenger injury scenario","226","110","317","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:13.442Z","INJ-05","Multi-vehicle crash with passengers and heavy damage","301","110","312","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:13.766Z","INJ-06","Motorcycle crash with helmet and rollover","276","110","324","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."
+"2026-06-05T15:55:14.087Z","INJ-07","Extreme injury stress test: multi-vehicle, pedestrian, passenger, heavy damage","500","110","320","500","","","","","Tahminleme sırasında beklenmeyen bir hata oluştu."

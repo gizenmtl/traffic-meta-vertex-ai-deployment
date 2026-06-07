@@ -1,0 +1,6 @@
+caseId,sourceRowIndex,httpStatus,latencyMs,local_driver_dead,vertex_driver_dead,match_driver_dead,local_driver_injured,vertex_driver_injured,match_driver_injured,local_total_dead,vertex_total_dead,match_total_dead,local_total_injured,vertex_total_injured,match_total_injured,all_match,error
+GOLD-001,0,200,871,0,0,true,1,1,true,0,0,true,3,3,true,true,
+GOLD-002,1,200,685,0,0,true,1,1,true,0,0,true,1,1,true,true,
+GOLD-003,2,200,669,1,1,true,0,0,true,1,1,true,0,0,true,true,
+GOLD-004,3,200,635,0,0,true,1,1,true,0,0,true,1,1,true,true,
+GOLD-005,4,200,593,0,0,true,1,1,true,0,0,true,2,2,true,true,
